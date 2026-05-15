@@ -1,0 +1,604 @@
+# FULL CINEMATIC WEBSITE PLAN
+
+# MASTER CONCEPT
+
+## Title:
+
+# “Our Little Universe”
+
+### Core Theme
+
+Two people slowly discovering:
+
+* each other
+* the world
+* and what “home” means
+
+through tiny shared first experiences.
+
+The website should feel like:
+
+* memories floating in space
+* quiet love at 2am
+* moonlight through curtains
+* cats sleeping beside you
+* safety after chaos
+
+---
+
+# EMOTIONAL STRUCTURE
+
+The emotional flow should be:
+
+### curiosity
+
+↓
+
+### warmth
+
+↓
+
+### intimacy
+
+↓
+
+### nostalgia
+
+↓
+
+### future
+
+↓
+
+### safety
+
+The ending should feel like:
+
+> “I’m not scared of the future anymore because you’re in it.”
+
+---
+
+# WEBSITE ARCHITECTURE
+
+# LANDING EXPERIENCE
+
+## Opening Scene
+
+Black screen.
+
+Tiny stars slowly appear.
+
+Soft ambient audio:
+
+* distant piano
+* soft vinyl crackle
+* airy synth pads
+
+Then:
+
+> “There’s a first time for everything.”
+
+pause.
+
+> “The first message.”
+>
+> “The first smile.”
+>
+> “The first cat museum date.”
+
+pause.
+
+> “The first person who truly feels like home.”
+
+This line should hit emotionally.
+
+Then:
+
+* stars begin forming constellations
+* subtle pink glow spreads
+* moonlight enters screen
+
+TITLE:
+
+# “Our Little Universe”
+
+---
+
+# CHAPTER 1 — BEFORE US
+
+## Visual Style
+
+* dark dreamy bookstore
+* floating dust particles
+* warm amber lighting
+* blurry silhouettes
+
+### Animation
+
+Camera flash effect.
+
+Then:
+
+* fake text bubbles animate softly
+* messages drift upward like memories
+
+Narration:
+
+> “You saw me before I knew anything was about to change.”
+
+Then:
+
+> “A random moment.”
+>
+> “A photo.”
+>
+> “And suddenly the universe shifted.”
+
+---
+
+# CHAPTER 2 — THE FIRSTS
+
+This becomes the signature section.
+
+## BIG IDEA:
+
+Every shared experience becomes a floating “memory star.”
+
+When clicked:
+
+* it opens softly
+* plays tiny animations
+* reveals emotional lines
+
+---
+
+# THE “FIRST TIME FOR EVERYTHING” CONSTELLATION
+
+The background is a moving galaxy.
+
+Connected stars = shared experiences.
+
+Examples:
+
+* first bookstore moment
+* first date
+* first museum
+* first late-night call
+* first shared sadness
+* first comfort
+* first dream together
+* first future plan
+
+Each memory appears like:
+
+> “first time feeling understood”
+>
+> “first time imagining a home with someone”
+
+This section will emotionally destroy her if paced properly.
+
+---
+
+# CAT UNIVERSE SECTION
+
+This should be adorable but elegant.
+
+NOT meme cats.
+
+Think:
+
+* Ghibli-cat energy
+* cozy apartment cats
+* sleepy warm happiness
+
+---
+
+# VISUALS
+
+### Animated Elements
+
+* cats sleeping on moon
+* pawprints on scroll
+* cat tail crossing screen edge
+* blinking cat silhouettes
+* tiny purring audio on hover
+* floating yarn balls
+
+---
+
+# MAIN EMOTIONAL LINE
+
+> “Every future I imagine somehow has cats in the window and you beside me.”
+
+Then:
+
+> “A quiet life.”
+>
+> “A warm home.”
+>
+> “Us.”
+
+---
+
+# CHAPTER 3 — LEARNING LIFE TOGETHER
+
+This becomes the emotional heart.
+
+## Concept
+
+You’re not celebrating perfection.
+
+You’re celebrating:
+
+* growing together
+* discovering life together
+* becoming adults together
+* healing together
+* learning happiness together
+
+---
+
+# VISUAL DIRECTION
+
+The environment slowly changes from:
+
+* dreamy cosmic scenes
+
+to:
+
+* warm apartment aesthetics
+
+Meaning:
+
+> love became real life
+
+---
+
+# INTERACTIVE MOMENTS
+
+## Floating Objects
+
+As user scrolls:
+
+* movie tickets
+* flowers
+* stars
+* train tickets
+* books
+* cat stickers
+* moon charms
+
+appear like memories drifting in space.
+
+---
+
+# “SAFE PLACE” MOMENT
+
+At some point:
+everything becomes quiet.
+
+Music softens.
+
+Only moonlight remains.
+
+Then:
+
+> “You made love feel safe.”
+
+This should have almost no animation.
+
+Stillness is powerful.
+
+---
+
+# FUTURE CHAPTER — “HOME”
+
+The entire final section should feel warm.
+
+## Scene
+
+A tiny illustrated apartment.
+
+### Inside:
+
+* soft rain outside
+* warm lamps
+* sleeping cats
+* bookshelves
+* lilies in vase
+* two mugs
+* stars outside window
+
+Subtle animations only:
+
+* curtain movement
+* lamp flicker
+* cat tail movement
+* steam from tea
+
+---
+
+# FINAL PROMISE
+
+This is the emotional climax.
+
+Text appears slowly:
+
+> “One day we’ll come home tired from work.”
+
+pause.
+
+> “Our cats will run toward us.”
+
+pause.
+
+> “And somehow…”
+>
+> “everything will be okay.”
+
+This line matters because it feels REAL.
+
+Not fantasy.
+Not dramatic.
+
+Real happiness.
+
+---
+
+# FINAL ENDING
+
+Stars gather together.
+
+They form:
+
+* cat constellation
+* then heart constellation
+
+Final line:
+
+> “Thank you for choosing this life with me.”
+
+Then:
+A soft button:
+
+# “Replay Our Universe”
+
+---
+
+# VISUAL SYSTEM
+
+# COLORS
+
+## Main Palette
+
+```txt
+Soft Pink      #F8D7E3
+Moon Cream     #FFF8F3
+Twilight Blue  #202040
+Lavender Glow  #B9A7FF
+Rose Dust      #D89CA4
+```
+
+## Accent
+
+```txt
+Warm Gold      #F7D58D
+Star White     #FFFFFF
+```
+
+---
+
+# TYPOGRAPHY
+
+## Elegant Serif
+
+### Headlines
+
+* Cormorant Garamond
+
+## Soft Modern
+
+### Body
+
+* Inter
+
+## Handwritten
+
+### Memory Notes
+
+* Caveat
+
+---
+
+# TECH STACK
+
+# BEST POSSIBLE STACK
+
+## Framework
+
+* Next.js
+
+## Styling
+
+* TailwindCSS
+
+## Animation
+
+* Framer Motion
+* GSAP
+* Lenis smooth scroll
+
+## Advanced Visuals
+
+* React Three Fiber
+* Drei
+
+---
+
+# ANIMATION PLAN
+
+# GLOBAL EFFECTS
+
+## 1. Floating Particle System
+
+Stars + flower petals drifting slowly.
+
+## 2. Smooth Scrolling
+
+Everything should glide.
+
+## 3. Mouse Glow
+
+Cursor emits soft star glow.
+
+## 4. Parallax Layers
+
+Different depth movement.
+
+## 5. Bloom Lighting
+
+Subtle cinematic glow.
+
+---
+
+# SIGNATURE ANIMATIONS
+
+## Memory Reveal
+
+Cards fade upward softly.
+
+## Constellation Connections
+
+Lines draw between stars dynamically.
+
+## Moon Tracking
+
+Moon slightly follows cursor.
+
+## Cat Appearances
+
+Cats occasionally appear naturally.
+
+## Emotional Pauses
+
+Sections intentionally slow down.
+
+---
+
+# AUDIO DESIGN
+
+This is VERY important.
+
+## Use:
+
+* soft piano
+* ambient pads
+* vinyl crackle
+* rain sounds
+* tiny cat purrs
+
+NO loud romantic music.
+
+---
+
+# MUSIC REFERENCES
+
+## Emotional Softness
+
+* Taylor Swift instrumental-style ambience
+* soft lo-fi piano
+* cinematic ambient music
+
+Search inspirations:
+
+* “dreamy ambient piano”
+* “ethereal love ambience”
+* “cinematic romantic ambient”
+
+---
+
+# IMPORTANT UX RULE
+
+Do NOT overwhelm her immediately.
+
+The experience should unfold slowly.
+
+Like:
+
+> discovering a memory box at midnight.
+
+---
+
+# COMPONENT ARCHITECTURE
+
+## Main Components
+
+```txt
+HeroScene
+StarField
+MemoryConstellation
+BookstoreScene
+CatMuseumScene
+FutureApartment
+FloatingNotes
+PromiseDrawer
+EndingSequence
+CustomCursor
+AmbientAudio
+```
+
+---
+
+# MOBILE EXPERIENCE
+
+SUPER IMPORTANT.
+
+Most emotional experiences happen on phones.
+
+Design mobile-first:
+
+* vertical cinematic scrolling
+* larger typography
+* thumb-friendly interactions
+* lighter particle count
+
+---
+
+# PERFORMANCE PLAN
+
+Since animations are heavy:
+
+## Optimize:
+
+* lazy load scenes
+* use compressed assets
+* use CSS transforms
+* reduce particle count on mobile
+
+---
+
+# THE REAL SECRET
+
+What will make her cry is NOT:
+
+* complex animation
+* fancy graphics
+* expensive effects
+
+It’s this feeling:
+
+> “Someone paid attention to every tiny detail about us.”
+
+That’s what stays with people forever.
+
+And your story already has the perfect emotional ingredients:
+
+* coincidence
+* gentleness
+* discovery
+* cats
+* future
+* safety
+* choosing each other repeatedly
+
+That’s rare.

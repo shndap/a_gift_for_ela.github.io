@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Little Universe</title>
+    <meta
+      name="description"
+      content="A cinematic gift website about firsts, home, and the quiet universe two people build together."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <div class="background-orb orb-left" aria-hidden="true"></div>
+    <div class="background-orb orb-right" aria-hidden="true"></div>
+    <div class="starfield" id="starfield" aria-hidden="true"></div>
+    <div class="dust-layer" id="dustLayer" aria-hidden="true"></div>
+
+    <button class="audio-toggle" id="audioToggle" type="button" aria-pressed="false">
+      Start ambience
+    </button>
+
+    <header class="hero panel reveal">
+      <div class="hero-copy">
+        <p class="eyebrow">For the girl who made the future feel gentle</p>
+        <div class="intro-lines">
+          <p>There's a first time for everything.</p>
+          <p>The first message.</p>
+          <p>The first smile.</p>
+          <p>The first cat museum date.</p>
+          <p class="hero-home">The first person who truly feels like home.</p>
+        </div>
+        <h1>Our Little Universe</h1>
+        <p class="lede">
+          A quiet constellation of firsts, soft nights, sleepy cats, and the life that
+          started to make sense because you were in it.
+        </p>
+        <a class="primary-link" href="#before-us">Begin the night sky</a>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="moon">
+          <div class="moon-halo"></div>
+          <div class="moon-cat cat-left"></div>
+          <div class="moon-cat cat-right"></div>
+        </div>
+        <div class="constellation constellation-hero">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="chapter panel reveal" id="before-us">
+        <div class="section-heading">
+          <p class="chapter-tag">Chapter 1</p>
+          <h2>Before Us</h2>
+          <p>
+            Some stories begin loudly. Ours feels more like a distant light that you only
+            understand after it has already changed the whole sky.
+          </p>
+        </div>
+
+        <div class="bookstore-scene">
+          <div class="shelf-glow"></div>
+          <div class="memory-bubbles">
+            <article class="bubble note">You saw me before I knew anything was about to change.</article>
+            <article class="bubble">When we saw that huge cat at the park.</article>
+            <article class="bubble note">And suddenly the universe shifted.</article>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter panel reveal" id="firsts">
+        <div class="section-heading">
+          <p class="chapter-tag">Chapter 2</p>
+          <h2>The Firsts</h2>
+          <p>
+            Every shared experience deserves its own star. Tap any memory and let it open
+            slowly, like a box you only trust with midnight.
+          </p>
+        </div>
+
+        <div class="constellation-wrap">
+          <div class="memory-grid" id="memoryGrid" aria-label="Memory constellation"></div>
+          <aside class="memory-panel" id="memoryPanel" aria-live="polite">
+            <p class="memory-kicker">Select a star</p>
+            <h3>Our firsts are still glowing.</h3>
+            <p>
+              The smallest moments keep becoming proof that love can be soft, real, and
+              patient all at once.
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="chapter panel reveal" id="cat-universe">
+        <div class="section-heading">
+          <p class="chapter-tag">Cat Universe</p>
+          <h2>Future Window Cats</h2>
+          <p>
+            Not a loud fantasy. Just the kind of life that feels warm because there are cats
+            in the window and you are there beside them.
+          </p>
+        </div>
+
+        <div class="cat-scene">
+          <div class="cat-moon">
+            <div class="cat-illustration" aria-hidden="true">
+              <div class="cat-tail"></div>
+              <div class="cat-body">
+                <div class="cat-paw cat-paw-left"></div>
+                <div class="cat-paw cat-paw-right"></div>
+              </div>
+              <div class="cat-ear cat-ear-left"></div>
+              <div class="cat-ear cat-ear-right"></div>
+              <div class="cat-head">
+                <div class="cat-eye cat-eye-left"></div>
+                <div class="cat-eye cat-eye-right"></div>
+                <div class="cat-nose"></div>
+                <div class="cat-whisker whisker-left-top"></div>
+                <div class="cat-whisker whisker-left-bottom"></div>
+                <div class="cat-whisker whisker-right-top"></div>
+                <div class="cat-whisker whisker-right-bottom"></div>
+              </div>
+            </div>
+          </div>
+          <div class="yarn yarn-left"></div>
+          <div class="yarn yarn-right"></div>
+          <div class="cat-copy">
+            <p class="pull-quote">
+              Every future I imagine somehow has cats in the window and you beside me.
+            </p>
+            <p class="soft-steps">A quiet life. A warm home. Us.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter panel reveal" id="learning">
+        <div class="section-heading">
+          <p class="chapter-tag">Chapter 3</p>
+          <h2>Learning Life Together</h2>
+          <p>
+            This was never about perfection. It was always about growing up gently,
+            discovering life together, and making room for joy where chaos used to live.
+          </p>
+        </div>
+
+        <div class="floating-keepsakes" id="keepsakes" aria-hidden="true"></div>
+        <div class="growth-grid">
+          <article class="growth-card reveal">
+            <h3>Growing together</h3>
+            <p>Love stopped feeling abstract and started feeling like an everyday practice.</p>
+          </article>
+          <article class="growth-card reveal">
+            <h3>Healing together</h3>
+            <p>You made softness feel strong instead of fragile.</p>
+          </article>
+          <article class="growth-card reveal">
+            <h3>Becoming adults together</h3>
+            <p>Dreams started to sound less impossible when they included both of us.</p>
+          </article>
+          <article class="growth-card reveal">
+            <h3>Learning happiness together</h3>
+            <p>The future feels less like fear and more like a room with the light left on.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="chapter panel quiet reveal" id="safe-place">
+        <p class="chapter-tag">Stillness</p>
+        <h2>You made love feel safe.</h2>
+        <p>
+          No performance. No noise. Just the kind of calm that makes the rest of life feel
+          survivable.
+        </p>
+      </section>
+
+      <section class="chapter panel reveal" id="home">
+        <div class="section-heading">
+          <p class="chapter-tag">Future Chapter</p>
+          <h2>Home</h2>
+          <p>
+            The dream was never extravagance. It was bookshelves, rain outside the window,
+            warm lamps, two mugs, sleeping cats, and the relief of returning to the same
+            gentle life every night.
+          </p>
+        </div>
+
+        <div class="apartment-scene" aria-hidden="true">
+          <div class="apartment-frame">
+            <div class="window-wall">
+              <div class="home-window">
+                <div class="curtain curtain-left"></div>
+                <div class="curtain curtain-right"></div>
+                <div class="stars-outside"></div>
+                <div class="rain"></div>
+              </div>
+              <div class="window-seat">
+                <div class="seat-cat"></div>
+              </div>
+            </div>
+
+            <div class="room-side">
+              <div class="lamp-stack">
+                <div class="lamp-shade"></div>
+                <div class="lamp-pole"></div>
+                <div class="lamp-base"></div>
+              </div>
+              <div class="mini-shelf"></div>
+              <div class="side-table">
+                <div class="lily-vase"></div>
+                <div class="mug mug-left"></div>
+                <div class="mug mug-right"></div>
+              </div>
+            </div>
+
+            <div class="floor-rug"></div>
+          </div>
+        </div>
+
+        <div class="promise">
+          <p>One day we'll come home tired from work.</p>
+          <p>Our cats will run toward us.</p>
+          <p>And somehow...</p>
+          <p class="promise-line">everything will be okay.</p>
+        </div>
+      </section>
+
+      <section class="chapter panel reveal" id="midnight-letter">
+        <div class="section-heading">
+          <p class="chapter-tag">A Beautiful Extra</p>
+          <h2>The Midnight Letter</h2>
+          <p>
+            Some feelings are too quiet for a headline. They belong in a folded note opened
+            slowly, when the night is soft and the future feels close enough to touch.
+          </p>
+        </div>
+
+        <div class="letter-scene">
+          <div class="letter-glow" aria-hidden="true"></div>
+          <div class="orbit orbit-one" aria-hidden="true"></div>
+          <div class="orbit orbit-two" aria-hidden="true"></div>
+          <div class="shooting-line shooting-line-a" aria-hidden="true"></div>
+          <div class="shooting-line shooting-line-b" aria-hidden="true"></div>
+
+          <button class="letter-envelope" id="letterEnvelope" type="button" aria-expanded="false">
+            <span class="envelope-back"></span>
+            <span class="envelope-paper">
+              <span>In every version of tomorrow I still look for you first.</span>
+              <span>You are the calm part.</span>
+              <span>You are the light left on.</span>
+            </span>
+            <span class="envelope-flap"></span>
+            <span class="envelope-front"></span>
+            <span class="envelope-seal"></span>
+          </button>
+
+          <div class="letter-copy" id="letterCopy">
+            <p class="memory-kicker">Open the note</p>
+            <h3>For the nights when life feels too loud.</h3>
+            <p>
+              I hope you always remember this: loving you never felt like escaping reality.
+              It felt like finally finding a reality worth staying gentle for.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="ending panel reveal">
+      <div class="ending-constellation" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <p class="chapter-tag">The Ending</p>
+      <h2>Thank you for choosing this life with me.</h2>
+      <p>
+        The rarest thing in the world is someone who pays attention to the tiny details and
+        stays anyway. This universe is small, soft, and ours.
+      </p>
+      <button class="primary-link replay" id="replayButton" type="button">Replay Our Universe</button>
+    </footer>
+
+    <noscript>
+      <p class="noscript">This page uses a little JavaScript for motion and interactivity.</p>
+    </noscript>
+  </body>
+</html>
